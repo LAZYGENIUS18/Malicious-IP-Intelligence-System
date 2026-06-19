@@ -20,7 +20,7 @@ def main():
 
     print("\n=== Malicious IP Intelligence System ===\n")
 
-    csv_file = "LOG FILE PATH"
+    csv_file = "LOG FILE PATH "
 
     ips = extract_ips(csv_file)
 
